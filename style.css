@@ -59,7 +59,6 @@
     --text-size: 66ch;
     --layout-size: 72rem;
     --form-size: 54rem;
-    --transition-duration: 180ms;
     --focus-size: 3px;
     --focus-gap: 3px;
     --sticky-offset: 5rem;
@@ -88,12 +87,6 @@
       --color-error-bg: #3d2730;
       --color-disabled-bg: #23342b;
       --color-disabled-ink: #b8cdbf;
-    }
-  }
-
-  @media (prefers-reduced-motion: reduce) {
-    :root {
-      --transition-duration: 0ms;
     }
   }
 
@@ -421,8 +414,13 @@
   }
 
   a, .faq__summary, .form__field, .form__button {
-    transition-property: color, background-color, border-color;
-    transition-duration: var(--transition-duration);
+    transition: color 180ms, background-color 180ms, border-color 180ms;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    a, .faq__summary, .form__field, .form__button {
+      transition: none;
+    }
   }
 
   .site-header__link:hover {
