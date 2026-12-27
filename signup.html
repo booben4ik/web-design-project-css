@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Учебная форма записи на практикум по переводу игрового меню и реплик персонажей.">
+  <title>Запись на практикум — игровая локализация</title>
+  <link rel="icon" href="img/dialogue.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a href="#main">Перейти к основному содержанию</a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="about.html">О проекте</a></li>
+        <li><a href="signup.html">Запись</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="main" tabindex="-1">
+    <h1>Запись на практикум</h1>
+    <p>На учебном практикуме можно потренироваться переводить меню или реплики персонажей и проверить, как перевод выглядит в игре.</p>
+
+    <h2>Учебная форма записи</h2>
+    <p>Форма не оформляет реальную запись: она открывает главную страницу, а введённые значения попадают в адрес. Для проверки используйте вымышленное имя и адрес вроде player@example.com.</p>
+    <form method="get" action="index.html">
+      <p>
+        <label for="name">Имя</label><br>
+        <input type="text" id="name" name="name" required>
+      </p>
+      <p>
+        <label for="email">Электронная почта</label><br>
+        <input type="email" id="email" name="email" required>
+      </p>
+      <p>
+        <label for="topic">Тема практикума</label><br>
+        <select id="topic" name="topic" required>
+          <option value="">Выберите тему</option>
+          <option value="menu">Перевод меню</option>
+          <option value="dialogue">Перевод диалогов</option>
+        </select>
+      </p>
+      <button type="submit">Проверить запись</button>
+    </form>
+  </main>
+  <footer>
+    <p>Учебный сайт об игровой локализации</p>
+  </footer>
+</body>
+</html>

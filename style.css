@@ -1,0 +1,113 @@
+@layer reset, base, components;
+
+@layer reset {
+  *, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+}
+
+@layer base {
+  :root {
+    color-scheme: light;
+    --color-page: #f3f6ee;
+    --color-surface: #fffefa;
+    --color-text: #15291f;
+    --color-muted: #465a4e;
+    --color-border: #668170;
+    --color-divider: #cad8cd;
+    --color-accent: #155945;
+    --color-accent-hover: #0b4535;
+    --color-accent-active: #07382c;
+    --color-on-accent: #ffffff;
+    --color-tint: #e1f4e8;
+    --color-tint-strong: #cee9d9;
+    --color-brand: #142e25;
+    --color-on-brand: #f1fff4;
+    --color-brand-muted: #cbded2;
+    --color-brand-hover: #234839;
+    --color-brand-active: #315746;
+    --color-focus: #922e15;
+    --color-focus-brand: #ffc581;
+    --color-error: #972a3c;
+    --color-error-bg: #fff0f2;
+    --color-disabled-bg: #e9eee6;
+    --color-disabled-ink: #48554b;
+    --font-family: system-ui, "Segoe UI", Arial, sans-serif;
+    --font-small: 0.875rem;
+    --font-body: 1rem;
+    --font-lead: 1.125rem;
+    --font-heading: 1.5rem;
+    --font-hero: clamp(2.125rem, 1.3rem + 4vw, 4rem);
+    --leading: 1.6;
+    --leading-tight: 1.15;
+    --space-1: 0.25rem;
+    --space-2: 0.5rem;
+    --space-3: 0.75rem;
+    --space-4: 1rem;
+    --space-5: 1.5rem;
+    --space-6: 2rem;
+    --space-gutter: clamp(0.75rem, 0.4rem + 1.7vw, 2rem);
+    --space-panel: clamp(0.875rem, 0.575rem + 1.3vw, 1.75rem);
+    --space-section: clamp(1.25rem, 0.8rem + 2.4vw, 3rem);
+    --line-size: 1px;
+    --radius-small: 0.5rem;
+    --radius-large: 1rem;
+    --target-size: max(44px, 2.75rem);
+    --text-size: 66ch;
+    --layout-size: 72rem;
+    --form-size: 54rem;
+    --transition-duration: 180ms;
+    --focus-size: 3px;
+    --focus-gap: 3px;
+    --sticky-offset: 5rem;
+  }
+
+  html {
+    scroll-padding-block-start: var(--sticky-offset);
+  }
+
+  body {
+    background-color: var(--color-page);
+    color: var(--color-text);
+    font-family: var(--font-family);
+    font-size: var(--font-body);
+    line-height: var(--leading);
+  }
+
+  h1, h2 {
+    line-height: var(--leading-tight);
+    overflow-wrap: anywhere;
+  }
+
+  h1 {
+    font-size: var(--font-hero);
+  }
+
+  h2 {
+    font-size: var(--font-heading);
+  }
+
+  p, li, figcaption, blockquote {
+    max-inline-size: var(--text-size);
+  }
+
+  a {
+    color: var(--color-accent);
+  }
+
+  img, video {
+    display: block;
+    max-inline-size: 100%;
+    block-size: auto;
+    object-fit: contain;
+  }
+
+  button, input, select {
+    font: inherit;
+  }
+}
+
+@layer components {
+}

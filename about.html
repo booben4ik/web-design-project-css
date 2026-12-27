@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Как устроена работа над переводом игры: контекст, глоссарий и проверка в сборке.">
+  <title>О проекте — игровая локализация</title>
+  <link rel="icon" href="img/dialogue.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a href="#main">Перейти к основному содержанию</a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="about.html">О проекте</a></li>
+        <li><a href="signup.html">Запись</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="main" tabindex="-1">
+    <h1>О проекте</h1>
+    <p>Этот сайт показывает, как команда превращает исходные строки игры в понятный перевод и проверяет его прямо в игре.</p>
+
+    <h2>Как проверяют перевод</h2>
+    <ol>
+      <li>Смотрят, кто произносит реплику или где находится кнопка.</li>
+      <li>Записывают переводы повторяющихся имён и терминов в глоссарий.</li>
+      <li>Запускают игру и проверяют, читается ли текст на экране.</li>
+    </ol>
+    <figure>
+      <img src="img/menu.svg" width="272" height="120" alt="На кнопке длинная подпись обрывается на «Начать новую…», а короткая «Новая игра» помещается целиком.">
+      <figcaption>Пример проверки перевода: короткая подпись помещается на кнопке и сохраняет смысл.</figcaption>
+    </figure>
+    <p>Пример записи в отчёте: <time datetime="2026-12-20">20 декабря 2026 года</time> на экране выбора героя нашли обрезанную подсказку. В отчёт добавили снимок экрана и предложили сократить текст.</p>
+
+    <h2>Частые вопросы</h2>
+    <details>
+      <summary>Зачем нужен глоссарий?</summary>
+      <p>Чтобы предмет из задания можно было узнать в инвентаре. Если «Рунный ключ» в диалоге называется «Ключом с рунами», игрок может решить, что это два разных предмета.</p>
+    </details>
+    <details>
+      <summary>Что проверяет тестировщик локализации?</summary>
+      <p>На этапе <abbr lang="en" title="Localization Quality Assurance">LQA</abbr> проверяют качество перевода в игре: не обрезаются ли подписи на кнопках, правильно ли показаны буквы и подходят ли реплики к сцене.</p>
+    </details>
+
+    <h2>Что нужно локализовать в Steam</h2>
+    <blockquote cite="https://partner.steamgames.com/doc/store/localization?l=russian">
+      <p>В Steam поддерживаются два типа локализации: локализация страниц в магазине и внутриигровая локализация.</p>
+    </blockquote>
+    <p>Источник: <a href="https://partner.steamgames.com/doc/store/localization?l=russian" rel="noopener">документация Steamworks о локализации и настройках языка</a>.</p>
+  </main>
+  <footer>
+    <p>Учебный сайт об игровой локализации</p>
+  </footer>
+</body>
+</html>
