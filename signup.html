@@ -8,44 +8,50 @@
   <link rel="icon" href="img/dialogue.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
-  <header>
-    <a href="#main">Перейти к основному содержанию</a>
-    <nav>
-      <ul>
-        <li><a href="index.html">Главная</a></li>
-        <li><a href="about.html">О проекте</a></li>
-        <li><a href="signup.html">Запись</a></li>
+<body class="page">
+  <header class="site-header">
+    <a class="skip-link" href="#main">Перейти к основному содержанию</a>
+    <nav class="site-header__nav">
+      <ul class="site-header__menu">
+        <li><a class="site-header__link" href="index.html">Главная</a></li>
+        <li><a class="site-header__link" href="about.html">О проекте</a></li>
+        <li><a class="site-header__link site-header__link--current" href="signup.html">Запись</a></li>
       </ul>
     </nav>
   </header>
-  <main id="main" tabindex="-1">
-    <h1>Запись на практикум</h1>
-    <p>На учебном практикуме можно потренироваться переводить меню или реплики персонажей и проверить, как перевод выглядит в игре.</p>
+  <main class="page__content" id="main" tabindex="-1">
+    <div class="intro">
+      <h1 class="intro__title">Запись на практикум</h1>
+      <p class="intro__text">На учебном практикуме можно потренироваться переводить меню или реплики персонажей и проверить, как перевод выглядит в игре.</p>
+    </div>
 
-    <h2>Учебная форма записи</h2>
-    <p>Форма не оформляет реальную запись: она открывает главную страницу, а введённые значения попадают в адрес. Для проверки используйте вымышленное имя и адрес вроде player@example.com.</p>
-    <form method="get" action="index.html">
-      <p>
-        <label for="name">Имя</label><br>
-        <input type="text" id="name" name="name" required>
-      </p>
-      <p>
-        <label for="email">Электронная почта</label><br>
-        <input type="email" id="email" name="email" required>
-      </p>
-      <p>
-        <label for="topic">Тема практикума</label><br>
-        <select id="topic" name="topic" required>
-          <option value="">Выберите тему</option>
-          <option value="menu">Перевод меню</option>
-          <option value="dialogue">Перевод диалогов</option>
-        </select>
-      </p>
-      <button type="submit">Проверить запись</button>
-    </form>
+    <div class="panel panel--form">
+      <h2>Учебная форма записи</h2>
+      <p>Форма не оформляет реальную запись: она открывает главную страницу, а введённые значения попадают в адрес. Для проверки используйте вымышленное имя и адрес вроде player@example.com.</p>
+      <form class="form" method="get" action="index.html">
+        <p class="form__group">
+          <label class="form__label" for="name">Имя</label><br>
+          <input class="form__field" type="text" id="name" name="name" required>
+        </p>
+        <p class="form__group">
+          <label class="form__label" for="email">Электронная почта</label><br>
+          <input class="form__field" type="email" id="email" name="email" required>
+        </p>
+        <p class="form__group form__group--wide">
+          <label class="form__label" for="topic">Тема практикума</label><br>
+          <select class="form__field" id="topic" name="topic" required>
+            <option value="">Выберите тему</option>
+            <option value="menu">Перевод меню</option>
+            <option value="dialogue">Перевод диалогов</option>
+          </select>
+        </p>
+        <div class="form__actions">
+          <button class="form__button" type="submit">Проверить запись</button>
+        </div>
+      </form>
+    </div>
   </main>
-  <footer>
+  <footer class="site-footer">
     <p>Учебный сайт об игровой локализации</p>
   </footer>
 </body>

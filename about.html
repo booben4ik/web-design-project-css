@@ -8,50 +8,60 @@
   <link rel="icon" href="img/dialogue.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
-  <header>
-    <a href="#main">Перейти к основному содержанию</a>
-    <nav>
-      <ul>
-        <li><a href="index.html">Главная</a></li>
-        <li><a href="about.html">О проекте</a></li>
-        <li><a href="signup.html">Запись</a></li>
+<body class="page">
+  <header class="site-header">
+    <a class="skip-link" href="#main">Перейти к основному содержанию</a>
+    <nav class="site-header__nav">
+      <ul class="site-header__menu">
+        <li><a class="site-header__link" href="index.html">Главная</a></li>
+        <li><a class="site-header__link site-header__link--current" href="about.html">О проекте</a></li>
+        <li><a class="site-header__link" href="signup.html">Запись</a></li>
       </ul>
     </nav>
   </header>
-  <main id="main" tabindex="-1">
-    <h1>О проекте</h1>
-    <p>Этот сайт показывает, как команда превращает исходные строки игры в понятный перевод и проверяет его прямо в игре.</p>
+  <main class="page__content" id="main" tabindex="-1">
+    <div class="intro">
+      <h1 class="intro__title">О проекте</h1>
+      <p class="intro__text">Этот сайт показывает, как команда превращает исходные строки игры в понятный перевод и проверяет его прямо в игре.</p>
+    </div>
 
-    <h2>Как проверяют перевод</h2>
-    <ol>
-      <li>Смотрят, кто произносит реплику или где находится кнопка.</li>
-      <li>Записывают переводы повторяющихся имён и терминов в глоссарий.</li>
-      <li>Запускают игру и проверяют, читается ли текст на экране.</li>
-    </ol>
-    <figure>
-      <img src="img/menu.svg" width="272" height="120" alt="На кнопке длинная подпись обрывается на «Начать новую…», а короткая «Новая игра» помещается целиком.">
-      <figcaption>Пример проверки перевода: короткая подпись помещается на кнопке и сохраняет смысл.</figcaption>
-    </figure>
-    <p>Пример записи в отчёте: <time datetime="2026-12-20">20 декабря 2026 года</time> на экране выбора героя нашли обрезанную подсказку. В отчёт добавили снимок экрана и предложили сократить текст.</p>
+    <div class="page__grid">
+      <div class="panel">
+        <h2>Как проверяют перевод</h2>
+        <ol class="panel__list">
+          <li>Смотрят, кто произносит реплику или где находится кнопка.</li>
+          <li>Записывают переводы повторяющихся имён и терминов в глоссарий.</li>
+          <li>Запускают игру и проверяют, читается ли текст на экране.</li>
+        </ol>
+        <figure class="media">
+          <img class="media__image" src="img/menu.svg" width="272" height="120" alt="На кнопке длинная подпись обрывается на «Начать новую…», а короткая «Новая игра» помещается целиком.">
+          <figcaption class="media__caption">Пример проверки перевода: короткая подпись помещается на кнопке и сохраняет смысл.</figcaption>
+        </figure>
+        <p>Пример записи в отчёте: <time datetime="2026-12-20">20 декабря 2026 года</time> на экране выбора героя нашли обрезанную подсказку. В отчёт добавили снимок экрана и предложили сократить текст.</p>
+      </div>
 
-    <h2>Частые вопросы</h2>
-    <details>
-      <summary>Зачем нужен глоссарий?</summary>
-      <p>Чтобы предмет из задания можно было узнать в инвентаре. Если «Рунный ключ» в диалоге называется «Ключом с рунами», игрок может решить, что это два разных предмета.</p>
-    </details>
-    <details>
-      <summary>Что проверяет тестировщик локализации?</summary>
-      <p>На этапе <abbr lang="en" title="Localization Quality Assurance">LQA</abbr> проверяют качество перевода в игре: не обрезаются ли подписи на кнопках, правильно ли показаны буквы и подходят ли реплики к сцене.</p>
-    </details>
+      <div class="panel">
+        <h2>Частые вопросы</h2>
+        <details class="faq">
+          <summary class="faq__summary">Зачем нужен глоссарий?</summary>
+          <p class="faq__answer">Чтобы предмет из задания можно было узнать в инвентаре. Если «Рунный ключ» в диалоге называется «Ключом с рунами», игрок может решить, что это два разных предмета.</p>
+        </details>
+        <details class="faq">
+          <summary class="faq__summary">Что проверяет тестировщик локализации?</summary>
+          <p class="faq__answer">На этапе <abbr lang="en" title="Localization Quality Assurance">LQA</abbr> проверяют качество перевода в игре: не обрезаются ли подписи на кнопках, правильно ли показаны буквы и подходят ли реплики к сцене.</p>
+        </details>
+      </div>
 
-    <h2>Что нужно локализовать в Steam</h2>
-    <blockquote cite="https://partner.steamgames.com/doc/store/localization?l=russian">
-      <p>В Steam поддерживаются два типа локализации: локализация страниц в магазине и внутриигровая локализация.</p>
-    </blockquote>
-    <p>Источник: <a href="https://partner.steamgames.com/doc/store/localization?l=russian" rel="noopener">документация Steamworks о локализации и настройках языка</a>.</p>
+      <div class="panel panel--wide">
+        <h2>Что нужно локализовать в Steam</h2>
+        <blockquote class="panel__quote" cite="https://partner.steamgames.com/doc/store/localization?l=russian">
+          <p>В Steam поддерживаются два типа локализации: локализация страниц в магазине и внутриигровая локализация.</p>
+        </blockquote>
+        <p>Источник: <a href="https://partner.steamgames.com/doc/store/localization?l=russian" rel="noopener">документация Steamworks о локализации и настройках языка</a>.</p>
+      </div>
+    </div>
   </main>
-  <footer>
+  <footer class="site-footer">
     <p>Учебный сайт об игровой локализации</p>
   </footer>
 </body>
