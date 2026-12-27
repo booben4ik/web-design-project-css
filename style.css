@@ -64,6 +64,32 @@
     --sticky-offset: 5rem;
   }
 
+  @media (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+      --color-page: #101d17;
+      --color-surface: #182a21;
+      --color-text: #f0f8ef;
+      --color-muted: #bfd3c5;
+      --color-border: #799484;
+      --color-divider: #3d5548;
+      --color-accent: #92e5bf;
+      --color-accent-hover: #b7f4d5;
+      --color-accent-active: #caf9e0;
+      --color-on-accent: #123125;
+      --color-tint: #213d30;
+      --color-tint-strong: #2a4b3b;
+      --color-brand: #0c1813;
+      --color-brand-hover: #234839;
+      --color-brand-active: #315746;
+      --color-focus: #ffc581;
+      --color-error: #ffb6bf;
+      --color-error-bg: #3d2730;
+      --color-disabled-bg: #23342b;
+      --color-disabled-ink: #b8cdbf;
+    }
+  }
+
   html {
     scroll-padding-block-start: var(--sticky-offset);
   }
@@ -346,5 +372,41 @@
     color: var(--color-on-accent);
     cursor: pointer;
     font-weight: 700;
+  }
+
+  @media (min-width: 48rem) {
+    .site-header__menu {
+      justify-content: flex-start;
+    }
+
+    .intro {
+      padding: var(--space-section);
+    }
+
+    .intro--illustrated {
+      grid-template-columns: minmax(0, 1fr) auto;
+      align-items: center;
+    }
+
+    .intro__image {
+      grid-column: 2;
+      grid-row: 1 / span 2;
+      inline-size: clamp(7rem, 15vw, 11rem);
+      margin-inline-end: var(--space-3);
+    }
+
+    .page__grid, .form {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .panel--wide, .form__group--wide, .form__actions {
+      grid-column: 1 / -1;
+    }
+
+    .media--video {
+      grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+      align-items: center;
+      gap: var(--space-5);
+    }
   }
 }
